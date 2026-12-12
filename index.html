@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASAA — Siti Tuhfatul Asfia | Graphic Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        brush: ['"Permanent Marker"', 'cursive'],
+                        display: ['"Syne"', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        paperGray: '#EAE8E4',
+                        paperCrease: '#DCD9D2',
+                        arirangRed: '#FF2A26',
+                        arirangCoral: '#FF453A',
+                        inkBlack: '#1A1A1A',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #EAE8E4;
+            /* Tekstur kertas kusut / lipatan editorial ala poster */
+            background-image:
+                linear-gradient(125deg, rgba(255,255,255,0.45) 0%, rgba(0,0,0,0.03) 35%, rgba(255,255,255,0.35) 65%, rgba(0,0,0,0.04) 100%),
+                repeating-linear-gradient(45deg, rgba(26, 26, 26, 0.025) 0px, rgba(26, 26, 26, 0.025) 1px, transparent 1px, transparent 8px),
+                radial-gradient(circle at 20% 25%, rgba(255, 42, 38, 0.14) 0%, transparent 32%),
+                radial-gradient(circle at 82% 70%, rgba(255, 42, 38, 0.16) 0%, transparent 35%);
+            color: #1A1A1A;
+            /* Bingkai garis tepi merah menyala ala poster */
+            border-top: 8px solid #FF2A26;
+            border-bottom: 8px solid #FF2A26;
+        }
+
+        /* Strip stiker merah dengan tulisan tangan putih ala atas poster */
+        .red-tape-strip {
+            background-color: #FF2A26;
+            color: #FFFFFF;
+            box-shadow: 0 6px 16px rgba(255, 42, 38, 0.25);
+        }
+
+        /* Efek coretan kuas judul utama */
+        .brush-headline {
+            color: #FF2A26;
+            text-shadow: 2px 3px 0px rgba(26, 26, 26, 0.08);
+            letter-spacing: 0.04em;
+        }
+
+        /* Efek motion blur glow merah di belakang foto monokrom */
+        .red-aura {
+            box-shadow:
+                -14px 10px 28px rgba(255, 42, 38, 0.35),
+                14px -8px 26px rgba(255, 69, 58, 0.28);
+        }
+
+        /* Kartu poster bersih dengan aksen lipatan kertas */
+        .poster-panel {
+            background: rgba(255, 255, 255, 0.86);
+            backdrop-filter: blur(4px);
+            border: 1.5px solid rgba(26, 26, 26, 0.16);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+        }
+
+        /* Teks vertikal kecil di sisi kiri ala credit watermark */
+        .side-credit {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="antialiased relative overflow-x-hidden selection:bg-arirangRed selection:text-white">
+
+    <!-- Credit Vertikal Kiri ala Poster -->
+    <div aria-hidden="true" class="hidden xl:block fixed left-3 top-1/3 z-20 side-credit text-[11px] font-bold tracking-[0.25em] text-arirangRed/70 uppercase select-none">
+        @AASFIA_ • @ASAAINHERE
+    </div>
+
+    <!-- Top Red Tape Strips (Ala Strip Nama Merah di Bagian Atas Poster) -->
+    <header class="max-w-5xl mx-auto px-4 pt-6 pb-2">
+        <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 mb-5">
+            <div class="red-tape-strip px-4 py-1.5 -rotate-1 font-brush text-xs sm:text-sm tracking-widest uppercase">
+                SITI TUHFATUL ASFIA • ASAA
+            </div>
+            <div class="red-tape-strip px-4 py-1.5 rotate-1 font-brush text-xs sm:text-sm tracking-widest uppercase">
+                LOMBOK TIMUR • NTB
+            </div>
+        </div>
+
+        <!-- Navigasi Minimalis -->
+        <nav class="flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs font-extrabold uppercase tracking-widest text-inkBlack border-y border-inkBlack/15 py-2.5">
+            <a href="#profil" class="hover:text-arirangRed transition">Profil</a>
+            <span class="text-arirangRed">•</span>
+            <a href="#keahlian" class="hover:text-arirangRed transition">Keahlian</a>
+            <span class="text-arirangRed">•</span>
+            <a href="#aktivitas" class="hover:text-arirangRed transition">Aktivitas</a>
+            <span class="text-arirangRed">•</span>
+            <a href="#pendidikan" class="hover:text-arirangRed transition">Pendidikan</a>
+            <span class="text-arirangRed">•</span>
+            <a href="#hobi" class="hover:text-arirangRed transition">Hobi &amp; K-Pop</a>
+            <span class="text-arirangRed">•</span>
+            <a href="#kontak" class="hover:text-arirangRed transition">Kontak</a>
+        </nav>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 py-8 space-y-14">
+
+        <!-- HERO BANNER ALA POSTER ARIRANG -->
+        <section id="profil" class="relative text-center">
+            <!-- Judul Besar Coretan Kuas Merah -->
+            <div class="relative z-10 -mb-6 sm:-mb-10">
+                <h1 class="font-brush text-6xl sm:text-8xl md:text-9xl brush-headline uppercase select-none leading-none">
+                    ASAA!
+                </h1>
+            </div>
+
+            <!-- Keterangan Kiri & Kanan Sejajar Foto ala "BTS IS COMING!" & "FAÇA O PRE-SAVE" -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center relative z-20 pt-4">
+
+                <!-- Sisi Kiri -->
+                <div class="md:col-span-3 text-center md:text-left space-y-2 order-2 md:order-1">
+                    <p class="font-display font-extrabold text-xs sm:text-sm tracking-widest uppercase text-arirangRed">
+                        SEMESTER 5 • KEWIRAUSAHAAN
+                    </p>
+                    <p class="text-xs sm:text-sm font-semibold text-inkBlack/80 leading-relaxed">
+                        Fakultas Ekonomi dan Bisnis Islam, <strong>Universitas Islam Negeri Mataram</strong>.
+                    </p>
+                </div>
+
+                <!-- Foto Utama Monokrom di Tengah dengan Aura Merah -->
+                <div class="md:col-span-6 flex flex-col items-center order-1 md:order-2">
+                    <div class="relative w-64 sm:w-72 md:w-80">
+                        <div class="aspect-[4/5] w-full overflow-hidden rounded-2xl border-2 border-inkBlack/80 red-aura bg-zinc-300">
+                            <img src="WhatsApp Image 2026-12-12 at 20.01.10.jpeg" alt="Siti Tuhfatul Asfia (Asaa)" class="w-full h-full object-cover grayscale contrast-125 hover:grayscale-0 transition duration-500">
+                        </div>
+
+                        <!-- Mini Strip Foto Bawah ala Kolase Kontak Sheet di Poster -->
+                        <div class="mt-3 bg-white p-1.5 border border-inkBlack/30 shadow-md grid grid-cols-3 gap-1.5">
+                            <div class="aspect-video overflow-hidden bg-zinc-200">
+                                <img src="WhatsApp Image 2026-12-12 at 20.01.10.jpeg" alt="Asaa 1" class="w-full h-full object-cover object-top grayscale contrast-125">
+                            </div>
+                            <div class="aspect-video overflow-hidden bg-zinc-200">
+                                <img src="WhatsApp Image 2026-12-12 at 20.01.10.jpeg" alt="Asaa 2" class="w-full h-full object-cover object-center grayscale contrast-125">
+                            </div>
+                            <div class="aspect-video overflow-hidden bg-zinc-200">
+                                <img src="WhatsApp Image 2026-12-12 at 20.01.10.jpeg" alt="Asaa 3" class="w-full h-full object-cover object-bottom grayscale contrast-125">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sisi Kanan -->
+                <div class="md:col-span-3 text-center md:text-right space-y-2 order-3">
+                    <p class="font-display font-extrabold text-xs sm:text-sm tracking-widest uppercase text-arirangRed">
+                        SEPIT, 14 MARET 2006
+                    </p>
+                    <p class="text-xs sm:text-sm font-semibold text-inkBlack/80 leading-relaxed">
+                        Berasal dari <strong>Lombok Timur, Nusa Tenggara Barat</strong>.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bagian Teks Display Bawah Hero ala Tipografi Merah Poster -->
+            <div class="mt-8 space-y-3 max-w-3xl mx-auto">
+                <p class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-arirangRed">
+                    HALO! KENALKAN NAMA LENGKAPKU ADALAH SITI TUHFATUL ASFIA, BISA DIPANGGIL ASAA.
+                </p>
+                <div class="font-display font-extrabold text-xl sm:text-3xl tracking-[0.14em] uppercase text-arirangRed leading-snug">
+                    SITI &nbsp; TUHFATUL &nbsp; ASFIA<br>
+                    LOMBOK TIMUR &nbsp;•&nbsp; UIN MATARAM
+                </div>
+
+                <!-- Tombol Aksi Sosial Media -->
+                <div class="pt-4 flex flex-wrap justify-center gap-3">
+                    <a href="https://wa.me/6281927838529" target="_blank" class="bg-arirangRed text-white hover:bg-red-700 px-5 py-2.5 text-xs sm:text-sm font-extrabold uppercase tracking-wider transition inline-flex items-center gap-2 shadow">
+                        <i class="fab fa-whatsapp text-base"></i> WA: 081927838529
+                    </a>
+                    <a href="https://instagram.com/aasfia_" target="_blank" class="bg-inkBlack text-white hover:bg-zinc-800 px-5 py-2.5 text-xs sm:text-sm font-extrabold uppercase tracking-wider transition inline-flex items-center gap-2 shadow">
+                        <i class="fab fa-instagram text-base"></i> @aasfia_
+                    </a>
+                    <a href="https://tiktok.com/@asaainhere" target="_blank" class="bg-white border-2 border-inkBlack text-inkBlack hover:border-arirangRed hover:text-arirangRed px-5 py-2.5 text-xs sm:text-sm font-extrabold uppercase tracking-wider transition inline-flex items-center gap-2 shadow">
+                        <i class="fab fa-tiktok text-base"></i> @asaainhere
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- KEAHLIAN & BAKAT YANG DIKUASAI -->
+        <section id="keahlian" class="space-y-6">
+            <div class="text-center">
+                <span class="red-tape-strip px-4 py-1 font-brush text-lg sm:text-2xl tracking-wider uppercase inline-block -rotate-1">
+                    KEAHLIAN &amp; BAKATKU
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="poster-panel p-5 rounded-xl border-t-4 border-t-arirangRed">
+                    <div class="text-arirangRed text-xl mb-2"><i class="fas fa-scissors"></i></div>
+                    <h3 class="font-display font-extrabold text-base uppercase tracking-wide">Menjahit Baju Sendiri</h3>
+                    <p class="text-xs sm:text-sm text-inkBlack/80 mt-1.5 leading-relaxed">
+                        Mampu menjahit pakaian sendiri sesuai model dan ukuran yang diinginkan.
+                    </p>
+                </div>
+
+                <div class="poster-panel p-5 rounded-xl border-t-4 border-t-arirangRed">
+                    <div class="text-arirangRed text-xl mb-2"><i class="fas fa-gift"></i></div>
+                    <h3 class="font-display font-extrabold text-base uppercase tracking-wide">Membuat Merchandise</h3>
+                    <p class="text-xs sm:text-sm text-inkBlack/80 mt-1.5 leading-relaxed">
+                        Kreatif membuat berbagai <em>merchandise</em> unik sebagai wujud jiwa kewirausahaan.
+                    </p>
+                </div>
+
+                <div class="poster-panel p-5 rounded-xl border-t-4 border-t-arirangRed">
+                    <div class="text-arirangRed text-xl mb-2"><i class="fas fa-utensils"></i></div>
+                    <h3 class="font-display font-extrabold text-base uppercase tracking-wide">Memasak</h3>
+                    <p class="text-xs sm:text-sm text-inkBlack/80 mt-1.5 leading-relaxed">
+                        Senang memasak dan mengolah aneka hidangan lezat.
+                    </p>
+                </div>
+
+                <div class="poster-panel p-5 rounded-xl border-t-4 border-t-arirangRed">
+                    <div class="text-arirangRed text-xl mb-2"><i class="fas fa-microphone-lines"></i></div>
+                    <h3 class="font-display font-extrabold text-base uppercase tracking-wide">Menyanyi</h3>
+                    <p class="text-xs sm:text-sm text-inkBlack/80 mt-1.5 leading-relaxed">
+                        Suka menyanyi—tergantung <em>mood</em> dan kalau suaranya lagi bagus! 🎶
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ORGANISASI & PEKERJAAN -->
+        <section id="aktivitas" class="space-y-6">
+            <div class="text-center">
+                <span class="red-tape-strip px-4 py-1 font-brush text-lg sm:text-2xl tracking-wider uppercase inline-block rotate-1">
+                    ORGANISASI &amp; PEKERJAAN
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="poster-panel p-6 rounded-xl relative overflow-hidden">
+                    <span class="text-[11px] font-extrabold uppercase tracking-widest text-arirangRed block mb-1">
+                        HIMPUNAN MAHASISWA PROGRAM STUDI
+                    </span>
+                    <h3 class="font-display font-extrabold text-xl uppercase">HMPS — Divisi Minat dan Bakat</h3>
+                    <p class="text-sm text-inkBlack/80 mt-2 leading-relaxed">
+                        Aktif berkontribusi di <strong>HMPS Kewirausahaan</strong> Fakultas Ekonomi dan Bisnis Islam UIN Mataram pada <strong>Divisi Minat dan Bakat</strong>.
+                    </p>
+                </div>
+
+                <div class="poster-panel p-6 rounded-xl relative overflow-hidden">
+                    <span class="text-[11px] font-extrabold uppercase tracking-widest text-arirangRed block mb-1">
+                        PENGALAMAN KERJA SAAT INI
+                    </span>
+                    <h3 class="font-display font-extrabold text-xl uppercase">Waiters di FEBI Space</h3>
+                    <p class="text-sm text-inkBlack/80 mt-2 leading-relaxed">
+                        Saat ini bekerja sebagai <strong>waiters di FEBI Space</strong>, melatih pelayanan pelanggan yang ramah serta manajemen waktu antara kuliah dan kerja.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOBI & K-POP -->
+        <section id="hobi" class="space-y-6">
+            <div class="text-center">
+                <span class="red-tape-strip px-4 py-1 font-brush text-lg sm:text-2xl tracking-wider uppercase inline-block -rotate-1">
+                    HOBI &amp; HAL YANG DISUKAI
+                </span>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5 text-center">
+                <div class="poster-panel p-4 rounded-xl hover:border-arirangRed transition">
+                    <div class="text-2xl mb-1.5">✈️</div>
+                    <p class="font-extrabold text-xs uppercase tracking-wide">Traveling</p>
+                </div>
+                <div class="poster-panel p-4 rounded-xl hover:border-arirangRed transition">
+                    <div class="text-2xl mb-1.5">📖</div>
+                    <p class="font-extrabold text-xs uppercase tracking-wide">Baca Novel</p>
+                </div>
+                <div class="poster-panel p-4 rounded-xl hover:border-arirangRed transition">
+                    <div class="text-2xl mb-1.5">📚</div>
+                    <p class="font-extrabold text-xs uppercase tracking-wide">Baca Buku</p>
+                </div>
+                <div class="poster-panel p-4 rounded-xl hover:border-arirangRed transition">
+                    <div class="text-2xl mb-1.5">🎧</div>
+                    <p class="font-extrabold text-xs uppercase tracking-wide">Dengar Musik</p>
+                </div>
+                <div class="poster-panel p-4 rounded-xl hover:border-arirangRed transition">
+                    <div class="text-2xl mb-1.5">🎬</div>
+                    <p class="font-extrabold text-xs uppercase tracking-wide">Movie / Drama</p>
+                </div>
+                <div class="poster-panel p-4 rounded-xl border-2 border-arirangRed">
+                    <div class="text-2xl mb-1.5">🎤</div>
+                    <p class="font-extrabold text-xs uppercase tracking-wide text-arirangRed">Suka K-Pop</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RIWAYAT PENDIDIKAN -->
+        <section id="pendidikan" class="space-y-6">
+            <div class="text-center">
+                <span class="red-tape-strip px-4 py-1 font-brush text-lg sm:text-2xl tracking-wider uppercase inline-block rotate-1">
+                    RIWAYAT PENDIDIKAN
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="poster-panel p-5 rounded-xl border-l-4 border-l-arirangRed">
+                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-arirangRed">Sekarang • Semester 5</span>
+                    <h3 class="font-bold text-base mt-1">Universitas Islam Negeri Mataram</h3>
+                    <p class="text-xs text-inkBlack/75 mt-1">Jurusan Kewirausahaan • Fakultas Ekonomi dan Bisnis Islam</p>
+                </div>
+
+                <div class="poster-panel p-5 rounded-xl border-l-4 border-l-inkBlack">
+                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-inkBlack/60">Madrasah Aliyah</span>
+                    <h3 class="font-bold text-base mt-1">MA Hamzanwadi NWDI Pancor</h3>
+                </div>
+
+                <div class="poster-panel p-5 rounded-xl border-l-4 border-l-inkBlack">
+                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-inkBlack/60">Madrasah Tsanawiyah</span>
+                    <h3 class="font-bold text-base mt-1">MTs Mu'allimat NWDI Pancor</h3>
+                </div>
+
+                <div class="poster-panel p-5 rounded-xl border-l-4 border-l-inkBlack">
+                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-inkBlack/60">Sekolah Dasar</span>
+                    <h3 class="font-bold text-base mt-1">SD 2 Pancor</h3>
+                </div>
+
+                <div class="poster-panel p-5 rounded-xl border-l-4 border-l-inkBlack">
+                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-inkBlack/60">Taman Kanak-Kanak</span>
+                    <h3 class="font-bold text-base mt-1">TK Hamzanwadi NWDI Pancor</h3>
+                </div>
+
+                <div class="poster-panel p-5 rounded-xl border-l-4 border-l-inkBlack">
+                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-inkBlack/60">Pendidikan Anak Usia Dini</span>
+                    <h3 class="font-bold text-base mt-1">PAUD Siti Khadijah</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- KONTAK -->
+        <section id="kontak" class="poster-panel p-7 sm:p-9 rounded-2xl text-center border-2 border-arirangRed">
+            <p class="font-brush text-2xl sm:text-3xl text-arirangRed uppercase tracking-wider mb-2">
+                LET'S CONNECT WITH ASAA!
+            </p>
+            <p class="text-xs sm:text-sm text-inkBlack/80 max-w-md mx-auto mb-6">
+                Jangan ragu untuk menyapa lewat WhatsApp, Instagram, atau TikTok buat ngobrol soal kewirausahaan, jahit baju, merchandise, novel, maupun K-Pop!
+            </p>
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="https://wa.me/6281927838529" target="_blank" class="bg-arirangRed text-white hover:bg-red-700 px-5 py-2.5 text-xs sm:text-sm font-extrabold uppercase tracking-wider transition inline-flex items-center gap-2">
+                    <i class="fab fa-whatsapp text-base"></i> 081927838529
+                </a>
+                <a href="https://instagram.com/aasfia_" target="_blank" class="bg-inkBlack text-white hover:bg-zinc-800 px-5 py-2.5 text-xs sm:text-sm font-extrabold uppercase tracking-wider transition inline-flex items-center gap-2">
+                    <i class="fab fa-instagram text-base"></i> @aasfia_
+                </a>
+                <a href="https://tiktok.com/@asaainhere" target="_blank" class="bg-white border-2 border-inkBlack text-inkBlack hover:border-arirangRed hover:text-arirangRed px-5 py-2.5 text-xs sm:text-sm font-extrabold uppercase tracking-wider transition inline-flex items-center gap-2">
+                    <i class="fab fa-tiktok text-base"></i> @asaainhere
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Ala Bottom Poster Credits -->
+    <footer class="max-w-5xl mx-auto px-4 pt-4 pb-8 text-center space-y-2">
+        <p class="text-[11px] font-extrabold uppercase tracking-wider text-arirangRed">
+            SITI TUHFATUL ASFIA • SEPIT, 14 MARET 2006 • LOMBOK TIMUR, NUSA TENGGARA BARAT
+        </p>
+        <div class="font-display font-extrabold text-base sm:text-xl tracking-[0.18em] uppercase text-arirangRed">
+            ASAA &nbsp;•&nbsp; @AASFIA_ &nbsp;•&nbsp; @ASAAINHERE
+        </div>
+    </footer>
+
+</body>
+</html>
